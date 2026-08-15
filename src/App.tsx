@@ -1,4 +1,5 @@
 import { useState, useCallback } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import Navbar from "./components/Navbar";
 import CustomerView from "./components/CustomerView";
 import CustomerJobs from "./components/CustomerJobs";
@@ -182,6 +183,7 @@ export default function App() {
           onDepartmentsUpdate={handleDepartmentsUpdate}
         />
       )}
+      <Analytics />
     </div>
   );
 }
