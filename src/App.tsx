@@ -1,4 +1,5 @@
 import { useState, useCallback } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Navbar from "./components/Navbar";
 import CustomerView from "./components/CustomerView";
 import CustomerJobs from "./components/CustomerJobs";
@@ -101,6 +102,7 @@ export default function App() {
           deployOpen
         />
         <DeploymentGuide onClose={() => setDeployOpen(false)} />
+        <SpeedInsights />
       </div>
     );
   }
@@ -182,6 +184,7 @@ export default function App() {
           onDepartmentsUpdate={handleDepartmentsUpdate}
         />
       )}
+      <SpeedInsights />
     </div>
   );
 }
